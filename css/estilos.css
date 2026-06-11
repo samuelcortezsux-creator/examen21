@@ -1,0 +1,93 @@
+:root{
+    --amarillo:#ffc107;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+}
+
+#header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.contenedor{
+    display:flex;
+    min-height:80vh;
+}
+
+#sidebar{
+    width:220px;
+    background:#f8f9fa;
+    padding:15px;
+    border-right:1px solid #ddd;
+}
+
+.menu-label{
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.nav-btn{
+    display:block;
+    text-decoration:none;
+    color:black;
+    padding:10px;
+    margin-bottom:10px;
+    background:#e9ecef;
+    border-radius:5px;
+    text-align:center;
+}
+
+#contenido{
+    flex:1;
+    padding:20px;
+}
+
+#publicidad{
+    width:250px;
+    background:#f8f9fa;
+    border-left:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+.pub-label{
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.avatar{
+    font-size:80px;
+}
+
+.carousel-item img{
+    height:400px;
+    object-fit:cover;
+}
+
+#footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+.grilla{
+    display:grid;
+    grid-template-columns:repeat(8, 30px);
+    gap:3px;
+    margin-bottom:20px;
+}
+
+.celda{
+    width:30px;
+    height:30px;
+    border:1px solid #ccc;
+}
+
+.celda.on{
+    background:#0d6efd;
+}
